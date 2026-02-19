@@ -1,0 +1,96 @@
+/* Estilos Generales */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+
+section {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+    margin-top: 0;
+    font-size: 1.2rem;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* Contenedor de botones */
+.botonera {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Estilo Base de Botones */
+button {
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Botones específicos según el escenario */
+
+/* Cronómetro: Estilo neutral/clásico */
+.btn-cronometro {
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+.btn-cronometro:hover {
+    background-color: #d0d0d0;
+}
+
+/* Reiniciar: Estilo de alerta/limpieza */
+.btn-reiniciar {
+    background-color: #ff4757;
+    color: white;
+}
+
+.btn-reiniciar:hover {
+    background-color: #ff6b81;
+}
+
+/* Sumatoria: Color azul según el Recurso Visual 18 */
+.btn-sumar {
+    background-color: #4a90e2; /* Azul del recurso visual  */
+    color: white;
+    width: 100%; /* Botón largo como en la guía [cite: 70] */
+}
+
+.btn-sumar:hover {
+    background-color: #357abd;
+}
+
+/* Sony: Estilo elegante/oscuro */
+.btn-sony {
+    background-color: #000;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-sony:hover {
+    background-color: #333;
+}
